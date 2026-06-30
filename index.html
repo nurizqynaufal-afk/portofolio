@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Pribadi | Modern & Profesional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="loading-screen">
+        <div class="spinner"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Naufal<span>.</span></a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">Tentang</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Pengalaman</a>
+                <a href="#contact" class="nav-link">Kontak</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero-section">
+        <div class="parallax-bg"></div>
+        <div class="container hero-container">
+            <div class="hero-content reveal-fade-up">
+                <span class="hero-subtitle">Halo, Selamat Datang</span>
+                <h1 class="hero-title">Saya <span class="text-gradient">Naufal</span></h1>
+                <h2 class="hero-typing">Saya seorang <span id="typing-text"></span><span class="cursor">|</span></h2>
+                <p class="hero-desc">Siswa SMKS ICB CINTA TEKNIKA yang berfokus pada pengembangan web modern, bersih, dan fungsional.</p>
+                <div class="hero-btns">
+                    <a href="#experience" class="btn btn-primary btn-ripple">Lihat Proyek</a>
+                    <a href="#contact" class="btn btn-outline btn-ripple">Hubungi Saya</a>
+                </div>
+            </div>
+            <div class="hero-image-container reveal-fade-up">
+                <div class="profile-glow"></div>
+                <div class="profile-img-box">
+                    <img src="images/WIN_20260511_09_04_07_Pro.jpg" alt="Foto Profil" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="profile-placeholder" style="display:none;"><i class="fas fa-user-astronaut"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section section">
+        <div class="container">
+            <h2 class="section-title reveal-fade-up">Tentang <span>Saya</span></h2>
+            
+            <div class="about-grid">
+                <div class="about-text reveal-fade-up">
+                    <h3>Membangun Solusi Digital Lewat Kode</h3>
+                    <p>Saya adalah seorang pelajar yang antusias dalam dunia rekayasa perangkat lunak dan pemrograman web. Saya senang memecahkan masalah kompleks dan mengubahnya menjadi aplikasi web yang interaktif, cepat, dan responsif.</p>
+                    <p><strong>Tujuan Belajar:</strong> Menguasai ekosistem web development secara mendalam (Full-Stack), mengeksplorasi arsitektur database yang efisien, serta menerapkan standar UI/UX modern di setiap proyek.</p>
+                    
+                    <div class="stats-container">
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="15">0</span><span>+</span>
+                            <p>Proyek Kelas</p>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="8">0</span><span>+</span>
+                            <p>Keahlian Tech</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-cards reveal-fade-up">
+                    <div class="info-card glass-card">
+                        <div class="info-icon"><i class="fas fa-code"></i></div>
+                        <div class="info-info">
+                            <h4>Web Developer</h4>
+                            <p>Fokus pada kode yang bersih dan optimasi performa halaman.</p>
+                        </div>
+                    </div>
+                    <div class="info-card glass-card">
+                        <div class="info-icon"><i class="fas fa-database"></i></div>
+                        <div class="info-info">
+                            <h4>Database Management</h4>
+                            <p>Senang menyusun struktur data logis dan relasional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="soft-skills-container reveal-fade-up">
+                <h3 class="soft-skills-title"><i class="fas fa-user-check"></i> Soft Skills</h3>
+                <div class="soft-skills-grid">
+                    <div class="info-card glass-card">
+                        <div class="info-icon"><i class="fas fa-comments"></i></div>
+                        <div class="info-info">
+                            <h4>Komunikasi & Kolaborasi</h4>
+                            <p>Mampu bekerja sama dengan baik dalam tim proyek serta menjelaskan ide-ide teknis dengan jelas dan mudah dipahami.</p>
+                        </div>
+                    </div>
+                    <div class="info-card glass-card">
+                        <div class="info-icon"><i class="fas fa-lightbulb"></i></div>
+                        <div class="info-info">
+                            <h4>Problem Solving</h4>
+                            <p>Berpikir kritis dalam menganalisis *bug* atau kendala sistem untuk menemukan solusi penulisan kode yang efisien.</p>
+                        </div>
+                    </div>
+                    <div class="info-card glass-card">
+                        <div class="info-icon"><i class="fas fa-clock"></i></div>
+                        <div class="info-info">
+                            <h4>Manajemen Waktu</h4>
+                            <p>Disiplin dalam membagi waktu pengerjaan tugas sekolah dan penyelesaian proyek aplikasi tepat pada waktunya.</p>
+                        </div>
+                    </div>
+                    <div class="info-card glass-card">
+                        <div class="info-icon"><i class="fas fa-sync-alt"></i></div>
+                        <div class="info-info">
+                            <h4>Adaptabilitas Tinggi</h4>
+                            <p>Cepat beradaptasi dalam mempelajari bahasa pemrograman baru, framework baru, ataupun logika algoritma yang dinamis.</p>
+                        </div>
+                    </div>
+                    <div class="info-card glass-card">
+                        <div class="info-icon"><i class="fas fa-paint-brush"></i></div>
+                        <div class="info-info">
+                            <h4>Kreativitas & Detail</h4>
+                            <p>Memiliki mata yang jeli terhadap keselarasan visual, estetika tata letak, dan detail kecil saat menyusun antarmuka aplikasi.</p>
+                        </div>
+                    </div>
+                    <div class="info-card glass-card">
+                        <div class="info-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="info-info">
+                            <h4>Kemauan Belajar</h4>
+                            <p>Selalu penasaran dan termotivasi untuk mengeksplorasi tren teknologi terbaru di industri web development secara mandiri.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section section">
+        <div class="container">
+            <h2 class="section-title reveal-fade-up">Keahlian <span>Teknis</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card glass-card reveal-fade-up">
+                    <div class="skill-header">
+                        <i class="fab fa-html5 skill-icon html-color"></i>
+                        <h4>HTML</h4>
+                    </div>
+                    <div class="progress-line"><span style="width: 90%;"></span></div>
+                </div>
+                <div class="skill-card glass-card reveal-fade-up">
+                    <div class="skill-header">
+                        <i class="fab fa-css3-alt skill-icon css-color"></i>
+                        <h4>CSS</h4>
+                    </div>
+                    <div class="progress-line"><span style="width: 85%;"></span></div>
+                </div>
+                <div class="skill-card glass-card reveal-fade-up">
+                    <div class="skill-header">
+                        <i class="fab fa-js skill-icon js-color"></i>
+                        <h4>JavaScript</h4>
+                    </div>
+                    <div class="progress-line"><span style="width: 75%;"></span></div>
+                </div>
+                <div class="skill-card glass-card reveal-fade-up">
+                    <div class="skill-header">
+                        <i class="fab fa-laravel skill-icon laravel-color"></i>
+                        <h4>Laravel</h4>
+                    </div>
+                    <div class="progress-line"><span style="width: 70%;"></span></div>
+                </div>
+                <div class="skill-card glass-card reveal-fade-up">
+                    <div class="skill-header">
+                        <i class="fab fa-git-alt skill-icon git-color"></i>
+                        <h4>Git</h4>
+                    </div>
+                    <div class="progress-line"><span style="width: 80%;"></span></div>
+                </div>
+                <div class="skill-card glass-card reveal-fade-up">
+                    <div class="skill-header">
+                        <i class="fab fa-github skill-icon github-color"></i>
+                        <h4>GitHub</h4>
+                    </div>
+                    <div class="progress-line"><span style="width: 85%;"></span></div>
+                </div>
+                <div class="skill-card glass-card reveal-fade-up">
+                    <div class="skill-header">
+                        <i class="fas fa-laptop-code skill-icon responsive-color"></i>
+                        <h4>Responsive Design</h4>
+                    </div>
+                    <div class="progress-line"><span style="width: 90%;"></span></div>
+                </div>
+                <div class="skill-card glass-card reveal-fade-up">
+                    <div class="skill-header">
+                        <i class="fas fa-palette skill-icon uiux-color"></i>
+                        <h4>UI/UX Dasar</h4>
+                    </div>
+                    <div class="progress-line"><span style="width: 75%;"></span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience-section section">
+        <div class="container">
+            <h2 class="section-title reveal-fade-up">Jalur <span>Pengalaman</span></h2>
+            <div class="timeline">
+                <div class="timeline-item left reveal-fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Maret 2026 - Sekarang</span>
+                        <h3>Pengembangan Produk NUVV</h3>
+                        <p>Merancang identitas visual, kemasan produk, dan konsep branding digital untuk lini lilin aroma terapi "NUVV By Naufal".</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item right reveal-fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Januari 2026</span>
+                        <h3>Proyek Aplikasi Nopel Tiket & Snapbooth</h3>
+                        <p>Mengembangkan desain sistem aplikasi pemesanan tiket kereta mandiri ("Nopel Tiket") dan membuat aset visual logo minimalis untuk Snapbooth Studio.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item left reveal-fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">November 2025</span>
+                        <h3>Sistem Stok Barang (Nopel Inventory)</h3>
+                        <p>Membangun aplikasi web manajemen inventaris berbasis PHP dan MySQL untuk mempermudah kontrol data stok barang masuk dan keluar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section section">
+        <div class="container">
+            <h2 class="section-title reveal-fade-up">Hubungi <span>Saya</span></h2>
+            <div class="contact-grid">
+                <div class="contact-info reveal-fade-up">
+                    <h3>Mari Berkolaborasi!</h3>
+                    <p>Punya ide proyek menarik atau ingin berdiskusi seputar pemrograman? Jangan ragu untuk mengirim pesan melalui form atau media sosial saya.</p>
+                    
+                    <div class="contact-socials">
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nurizqynaufal@gmail.com&su=Tanya%20Seputar%20Web%20Developer" class="social-btn email-btn btn-ripple" target="_blank">
+                            <i class="fas fa-envelope"></i> Email
+                        </a>
+                        <a href="https://wa.me/6285728153680?text=Halo%20Naufal,%20saya%20tertarik%20untuk%20berkolaborasi%20denganmu." class="social-btn wa-btn btn-ripple" target="_blank">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                        <a href="https://instagram.com/nrzqy29" class="social-btn ig-btn btn-ripple" target="_blank">
+                            <i class="fab fa-instagram"></i> Instagram
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container reveal-fade-up">
+                    <form class="contact-form glass-card" id="portfolio-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Nama Anda</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Email Anda</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" required placeholder=" "></textarea>
+                            <label for="message">Pesan Anda</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-ripple">Kirim Pesan <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Naufal. All Rights Reserved. Dibuat dengan dedikasi penuh.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="btn-icon btn-ripple" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
