@@ -405,6 +405,14 @@ a {
     .timeline-item { width: 100%; padding-left: 50px; padding-right: 0; }
     .timeline-item.right { left: 0; }
     .timeline-dot { left: 12px; right: auto; }
+    @media (max-width: 992px) {
+    /* ... kode yang lain ... */
+    .hero-btns { 
+        justify-content: center; 
+        flex-wrap: wrap; /* Agar kalau di layar HP sempit, tombol ke-3 otomatis turun dengan rapi */
+        gap: 12px;
+    }
+}
 }
 
 @media (max-width: 768px) {
